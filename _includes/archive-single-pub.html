@@ -19,7 +19,7 @@
     <article class="archive__item"
            itemscope itemtype="http://schema.org/CreativeWork"
            {% if include.featured %}style="min-height: 150px; margin-bottom: 1rem;"{% else %}style="margin-bottom: 1rem;"{% endif %}>
-    {% if post.header.teaser %}
+    {% if post.header.teaser and post.header.teaser != "" %}
     {% if post.collection == "software" or "publications" %}
       {% assign pull = "pull-left" %}
     {% else %}

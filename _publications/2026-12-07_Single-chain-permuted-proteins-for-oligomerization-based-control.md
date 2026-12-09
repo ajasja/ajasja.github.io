@@ -8,7 +8,7 @@ paperurl:
 doi: 10.1038/s41467-026-79928-1
 type: "Paper"
 header:
-  teaser: "logo.webp"
+  teaser: ""
 project:
 featured: false
 readMore: true

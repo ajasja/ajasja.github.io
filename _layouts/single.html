@@ -132,7 +132,7 @@ layout: default
           {% endif %}
           </span><br>
 
-          {% if page.header.teaser %}
+          {% if page.header.teaser and page.header.teaser != "" %}
             {% if page.header.teaser contains 'https://' %}
               {% capture postHeaderTeaser %}{{ page.header.teaser }}{% endcapture %}
             {% else %}

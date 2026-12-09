@@ -3,7 +3,7 @@ title: "Teo Stupar"
 title2: 
 collection: team
 header:
-  teaser: ../logo.webp 
+  teaser: Stupar_Teo.webp 
 tags: student
 tagline: MSc student
 location: 

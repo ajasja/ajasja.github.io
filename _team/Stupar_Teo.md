@@ -17,7 +17,7 @@ publons: #"https://publons.com/researcher/1234/testni-primer/"
 googlescholar: #"https://scholar.google.com/citations?user=aaa"
 researchgate: #"Testni-Primer"
 projects: 
-foto: 
+foto: Erika Pečjak
 ---
 Teo works developing electric microscope cells
 <br>
